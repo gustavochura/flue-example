@@ -1,0 +1,20 @@
+{
+  "name": "flue-example",
+  "module": "index.ts",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "dev": "flue dev --target node --env .env"
+  },
+  "devDependencies": {
+    "@types/bun": "latest"
+  },
+  "peerDependencies": {
+    "typescript": "^5"
+  },
+  "dependencies": {
+    "@flue/cli": "^0.3.11",
+    "@flue/sdk": "^0.3.11",
+    "valibot": "^1.4.0"
+  }
+}
